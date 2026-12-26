@@ -1,0 +1,124 @@
+body{
+    font-family:Arial;
+   
+}
+
+.bg-utama {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;     
+  height: 100vh; 
+  object-fit: cover;
+  z-index: -1;
+}
+
+.container{
+    margin-top:80px;
+    margin-left:40px;
+    margin-right:40px;
+    padding:20px;
+    background-color:#ffffff;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08)
+}
+
+.container-1{
+    font-size:10px;
+}
+
+h1{
+    color:#4444449d;
+    font-weight:200;
+    text-align:center;
+}
+
+.judul{
+    font-weight:bold;
+    padding:2px;
+    color:rgb(73, 73, 73);
+    text-align:center;
+}
+
+span{
+    display:block;
+}
+
+.paragraft{
+    color:#4444449d;
+    text-align:center;
+}
+
+.container-2{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:25px;
+    padding:40px;
+}
+
+/* box */
+
+.wadah-1{
+    padding:8px 15px 0px 15px; 
+    width:140px;
+    height:120px;
+    font-size:6px;
+    box-shadow:0 15px 30px rgba(0, 0, 0, 0.08);
+    border-radius:3px;
+}
+
+/* Untuk Supervisor */
+
+.background-1{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    border-top:2px solid #45d3d3;
+    background-repeat:no-repeat;
+    background-size:30px;
+    background-position:right 20px bottom 20px;
+    background-image:url("../images/gambar-2.png")
+}
+
+/* Untuk Team Builder */
+
+.background-2{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    border-top:2px solid #EA5353;
+    background-repeat:no-repeat;
+    background-size:30px;
+    background-position:right 20px bottom 170px;
+    background-image:url("../images/gambar-1.png")
+}
+
+.background-3{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    border-top:2px solid #FCAF4A;
+    background-repeat:no-repeat;
+    background-size:30px;
+    background-position:right 20px bottom 20px;
+    background-image:url("../images/gambar-3.png")
+}
+
+.background-4{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    border-top:2px solid #549EF2;
+    background-repeat:no-repeat;
+    background-size:30px;
+    background-position:right 20px bottom 20px;
+    background-image:url("../images/gambar-4.png")
+}
+
+h2{
+    color:#616161;
+}
+
+.background-p{
+     color:#4444449d;
+}
